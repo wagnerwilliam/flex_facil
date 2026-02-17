@@ -1,0 +1,163 @@
+/* Reset CSS */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+img{
+    width: 100%;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+/* End Reset CSS */ 
+
+/* BTN */
+
+.btn {
+    padding: 16px 32px;
+    background-color: black;
+    color: white;
+    border-radius: 100px;
+
+}
+
+/* Nivel 1 */
+.hero_section{
+    padding: 48px 0px;
+    background-color: #fbfbfb;
+}   
+
+.hero__block{
+    max-width: 920px;
+    display: flex;
+    flex-flow: row wrap;
+    margin: 0 auto;
+    padding: 16px;
+    gap: 48px;
+    align-items: center;
+}
+
+.hero__titles{
+    flex: 1 1 300px;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 16px;
+    gap: 16px;
+
+}
+
+.hero__img{
+    flex: 1 1 300px; /* Importante */
+}
+
+/* Nivel 2 */
+
+.flex-b__section {
+    padding: 48px 0px;
+    background-color: #fbfbfb;
+}
+
+.flex-b__block {
+    max-width: 920px;
+    padding: 16px;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 16px;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.flex-b__card {
+    flex: 1 1 250px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 16px;
+    padding: 16px;
+    background-color: white;
+}
+
+/* Nivel 3 */
+
+.flex-c__section {
+    padding: 48px 0px;
+    background-color: #c7bebe;
+
+}
+
+.flex-c__block {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: start;
+    gap: 32px;
+
+}
+
+.flex-c__cards {
+    display: flex;
+    flex-flow: row wrap;
+    padding: 16px 0px;
+    gap: 16px;
+}
+
+.flex-c__card {
+    flex: 1 1 300px;
+    padding: 16px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 16px;
+}
+
+
+/* Nivel 4 */
+
+.flex-d__section {
+    padding: 48px 0px;
+    background-color: #fbfbfb;
+}
+
+.flex-d__block {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 16px;
+    gap: 32px;
+}
+
+.flex-d__heading {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex-d__cards {
+    display: flex;
+    flex-flow: row wrap;
+    padding: 16px 0px;
+    gap: 16px;
+}
+
+.flex-d__card {
+    display: flex;
+    flex-flow: column nowrap;
+    flex: 1 1 300px;
+    padding: 16px;
+    gap: 16px;
+}
+
+.flex-d__footer {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+}   
